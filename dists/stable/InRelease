@@ -1,0 +1,53 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: apdOS
+Label: apdOS
+Suite: stable
+Codename: stable
+Architectures: amd64 all
+Components: main
+Description: apdOS Official Update Repository
+Date: Wed, 09 Dec 2026 19:35:58 +0000
+Date: Wed, 09 Dec 2026 19:35:58 +0000
+MD5Sum:
+ 0538b3beb10023a9313f43fbc1e0b0e3              222 Release
+ c05403141b566cec64dea0ceb6f73fca              414 main/binary-all/Packages
+ 1fbbeca2df2d449bcb2207e4d23fa5fa              324 main/binary-all/Packages.gz
+ c05403141b566cec64dea0ceb6f73fca              414 main/binary-amd64/Packages
+ 1fbbeca2df2d449bcb2207e4d23fa5fa              324 main/binary-amd64/Packages.gz
+SHA1:
+ 61e44ea9a3db80c70c3be36328b951c1f70c49d6              222 Release
+ 33dad2e90c5adcd835f6ad1beb344220e194d18c              414 main/binary-all/Packages
+ b8f4eb3bffc80321c4d3097d4ed35d66de364b1b              324 main/binary-all/Packages.gz
+ 33dad2e90c5adcd835f6ad1beb344220e194d18c              414 main/binary-amd64/Packages
+ b8f4eb3bffc80321c4d3097d4ed35d66de364b1b              324 main/binary-amd64/Packages.gz
+SHA256:
+ 693f0b17922a7d0a2fdf877b25834e82399de490c0839b0df9968158f47db22c              222 Release
+ 6f1394b062255c6e154562d6b66171aba36aac2e0cdcfbf2e9eb824a3e1c81b3              414 main/binary-all/Packages
+ bf1b959ec72aa654674720207d5c3b401a58f38cb7dab4f6589154c1a79c8374              324 main/binary-all/Packages.gz
+ 6f1394b062255c6e154562d6b66171aba36aac2e0cdcfbf2e9eb824a3e1c81b3              414 main/binary-amd64/Packages
+ bf1b959ec72aa654674720207d5c3b401a58f38cb7dab4f6589154c1a79c8374              324 main/binary-amd64/Packages.gz
+SHA512:
+ 052585b0be4c6617d20fd1fe2d8e0c320389bafcaab7c97ae69f85ab882d967990d043001b22c581bf8cd3d04c542db6ceaac515827fb0555140637e4b5a40bd              222 Release
+ dbf64a7f512cdc7c5cf598232ccb1cf25f4f144ce5743b534567caa5b858890db7ccc34f7468c07cb6357cc48c5414b74ce3b6636fcb4f14d62fa7e155215f92              414 main/binary-all/Packages
+ 374d5068a993ba8aa38f0d0798d00d13f7b3c04aeddce59bf49a124ed77b4c3218d35ed4b652b9b47c199452bfeee4ce4cc6ec112a8bd293d61ba8246f5c2327              324 main/binary-all/Packages.gz
+ dbf64a7f512cdc7c5cf598232ccb1cf25f4f144ce5743b534567caa5b858890db7ccc34f7468c07cb6357cc48c5414b74ce3b6636fcb4f14d62fa7e155215f92              414 main/binary-amd64/Packages
+ 374d5068a993ba8aa38f0d0798d00d13f7b3c04aeddce59bf49a124ed77b4c3218d35ed4b652b9b47c199452bfeee4ce4cc6ec112a8bd293d61ba8246f5c2327              324 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQJLBAEBCgA1FiEElHO3RNMmKIXz5UuStp6+OCt8FTAFAmsZrZ8XHGFwZG9zQHFz
+b2Z0dmlydHVhbC50b3AACgkQtp6+OCt8FTBouBAA0j/DeMp9VQ5k96jQ3sIs44lQ
+7OChbdNGfgqZw+K/j443Lmf9yT4vGLSViCm5AGnfePRgHJCcxSKjtUvmOY6iaJJt
+iXnZb0VtlX+P9Gr6v3wvopZCanFqqNYqiDxI50z+A5KsW1xXeS6teRwQfZco0jnl
+NYw4oulYYRtK0Qhe4tyKttKCMvf8yh9YQy85DXUgkWmEQwZul5IIwsdLEbl3QXX/
+pjSOt9qPEUiNoZ0JZcm+TImVifAxBjEX2bmu/hp76ZO5pk5xxFgl7cVmd2SAusBJ
+rFAC5wmEWlg9eUKw+a4KULuiP7ZFhfayuVJZfSaMnL+8Mqwh+C7LhFM6KlpoOqiB
+JZT3hHJqSdbppqf2iDEGWubvu2xOqh8qEkhbEHgaK9VA4lpz/MIfWxbTpes+esE+
+xCbLmtfZhcolIj3Bs9BPMccMS5Q1mOir3v18zL35RQaC/odSR/ztqXg+7Q52rmMy
+4zHZrwiiwmFHer3K1/APk0iuxMqGB1+W3Yp2EttfSLFcpOmUDPSeq17qBq1oHTRX
+EU3b2ONKs8ovgY2QchzffP+ztQbVAJMzi2xULON/74Bz7IzzEwxfZz+u9cV35y60
+vUiZGx40rivm7COUO2GU2RLjt+63M87PsZUuu0Tj76HilO04ItbWCsjAe5K7WM2F
+RckN0X3A2tY2vTuAAWA=
+=KUty
+-----END PGP SIGNATURE-----
