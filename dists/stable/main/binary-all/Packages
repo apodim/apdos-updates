@@ -1,13 +1,14 @@
 Package: apdos-updates
-Version: 1.5
+Version: 1.6
 Architecture: all
 Maintainer: Apodim <apdos@qsoftvirtual.top>
-Filename: pool/main/apdos-updates_1.5_all.deb
-Size: 1208
-MD5sum: 0fb6a46bbf284ff791cd4ba24584da43
-SHA1: 3280eb20c62648177f9cc2d963679f12fe07d786
-SHA256: f56483439be1aae990562e4646631081c933c2f627fc51e3205e7b01b1850e4e
+Depends: numlockx
+Filename: pool/main/apdos-updates_1.6_all.deb
+Size: 978
+MD5sum: 3f0163bcb8eb61ef4c7d571ed05a6581
+SHA1: 4c54602da4a0f7fa84d42952268f55a10152d754
+SHA256: 724d36a1388b53df244a113bdbc0b19b11dc737928bc4b17511d0f1a5a888fdf
 Section: metapackages
 Priority: optional
-Description: apdOS 1.5 Update - Force GRUB menu and UEFI labels to apdOS 01 Cinnamon
+Description: apdOS 1.6 Update - Install numlockx and enable NumLock and user backgrounds on login screen
 
