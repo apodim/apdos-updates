@@ -5,29 +5,29 @@ Codename: stable
 Architectures: amd64 all
 Components: main
 Description: apdOS Official Update Repository
-Date: Thu, 10 Dec 2026 14:34:51 +0000
-Date: Thu, 10 Dec 2026 14:34:51 +0000
+Date: Thu, 10 Dec 2026 14:37:24 +0000
+Date: Thu, 10 Dec 2026 14:37:24 +0000
 MD5Sum:
- eff0563e0e3ba8f65360b2949a1ec25c              222 Release
+ 98ab05bb4d584e407f96ec8ceb8a6d11              222 Release
  c5e1d72442ea49add3eaf16a97309f98              439 main/binary-all/Packages
- 9c8e68c1d4c83ddfb6e552bfc7f2d9ab              344 main/binary-all/Packages.gz
+ 125509f196596c313577a751b442b3af              344 main/binary-all/Packages.gz
  c5e1d72442ea49add3eaf16a97309f98              439 main/binary-amd64/Packages
- 9c8e68c1d4c83ddfb6e552bfc7f2d9ab              344 main/binary-amd64/Packages.gz
+ 125509f196596c313577a751b442b3af              344 main/binary-amd64/Packages.gz
 SHA1:
- 9678677aa53d209f9bd96e07dafd7b205265243b              222 Release
+ c4ed85009350edce77092fab7e0f27a42b8fc74b              222 Release
  fd17ba5109a8d09282d6da8b98e9a79dc28d0c45              439 main/binary-all/Packages
- 9c9ce97add8fbc86cbbb2a5c63e589c43f495e64              344 main/binary-all/Packages.gz
+ 341cac30ba15aa7547fb84fe7853791e3ac87b62              344 main/binary-all/Packages.gz
  fd17ba5109a8d09282d6da8b98e9a79dc28d0c45              439 main/binary-amd64/Packages
- 9c9ce97add8fbc86cbbb2a5c63e589c43f495e64              344 main/binary-amd64/Packages.gz
+ 341cac30ba15aa7547fb84fe7853791e3ac87b62              344 main/binary-amd64/Packages.gz
 SHA256:
- 9ed147b066004b37ca5470a0e2fb78f5c01f4105422aba15bca5e2bd055eb7c1              222 Release
+ 4501ac82d0a87015b6083f28473b119e1ee522f5020cc42b3adee40dca4b9f9c              222 Release
  c3b443db798db59c543ed39afa9760aa4720b6a9c39ed4370e985cd9cf75f88c              439 main/binary-all/Packages
- 5885bb1b7e9ddf038a1b29a3b4b1d75b2181197e973d409ea170308dfd00bf0b              344 main/binary-all/Packages.gz
+ 52162016bd1e219232a476f9d470d8e209831acec199e0ab70e45aaf1a7ade60              344 main/binary-all/Packages.gz
  c3b443db798db59c543ed39afa9760aa4720b6a9c39ed4370e985cd9cf75f88c              439 main/binary-amd64/Packages
- 5885bb1b7e9ddf038a1b29a3b4b1d75b2181197e973d409ea170308dfd00bf0b              344 main/binary-amd64/Packages.gz
+ 52162016bd1e219232a476f9d470d8e209831acec199e0ab70e45aaf1a7ade60              344 main/binary-amd64/Packages.gz
 SHA512:
- 7c5c441746601397c702ba1f0ba7c6756f8596f3909f526c55226773133c2e2571dd1ee0d806620edc14a4abf9ab03eb1a0aeac06c6c6c526e3861074f81909c              222 Release
+ d9bdb4f126f7c8dea9dca458baeea5fe25f1714ec97ee16c5653da73b7208bf48a4c91fb5648ad831755c266836709e3d69415c0296e1d15f9854b111877f368              222 Release
  f18151abfc7dc0e2de6c91c25969f2406b3c57fbdd4d2dc468c189f06e6adf02e4b03207006343199020da673adae98aff6d57ab093dc3bdd994a405267ef396              439 main/binary-all/Packages
- 5658ae8980da93747640df4bf46f210e64beab7ed35d0c16f25b0af8290ebac7a62547a576fdfe171cb1bcfad81829a77d1542ccd0d1a1f79657852225acd295              344 main/binary-all/Packages.gz
+ 8b7f803001c369fcc3628f9d0d1f409fc56ff10355489a6b7b58079d2dba680fce58e8c57dc4de9fec34ef58a88dea72d5344b21b98bbbefec529bfb4ac05766              344 main/binary-all/Packages.gz
  f18151abfc7dc0e2de6c91c25969f2406b3c57fbdd4d2dc468c189f06e6adf02e4b03207006343199020da673adae98aff6d57ab093dc3bdd994a405267ef396              439 main/binary-amd64/Packages
- 5658ae8980da93747640df4bf46f210e64beab7ed35d0c16f25b0af8290ebac7a62547a576fdfe171cb1bcfad81829a77d1542ccd0d1a1f79657852225acd295              344 main/binary-amd64/Packages.gz
+ 8b7f803001c369fcc3628f9d0d1f409fc56ff10355489a6b7b58079d2dba680fce58e8c57dc4de9fec34ef58a88dea72d5344b21b98bbbefec529bfb4ac05766              344 main/binary-amd64/Packages.gz
