@@ -1,14 +1,13 @@
 Package: apdos-updates
-Version: 1.1
+Version: 1.2
 Architecture: all
 Maintainer: Apodim <apdos@qsoftvirtual.top>
-Depends: curl
-Filename: pool/main/apdos-updates_1.1_all.deb
-Size: 980
-MD5sum: 98b83197f40dd100758b780825f48f87
-SHA1: 64f2a2845b018b75b4ed67ffb53bd5dcb3af322d
-SHA256: 96ef7cfbaabb6aee201dea284a0f62f3561561bb9b530eafc78f4a14a4e589d0
+Filename: pool/main/apdos-updates_1.2_all.deb
+Size: 878
+MD5sum: ce517eebba6e26d5b7eb9534dd0070a9
+SHA1: ca48ffef939012a8ecebb11a13e8746c1ebfe867
+SHA256: 8879b6ec6274ad27896ff6c3e30e02a27703bd9f968866ed72732f064821738d
 Section: metapackages
 Priority: optional
-Description: apdOS 1.1 Update - Adds official Brave Browser support
+Description: apdOS 1.2 Update - Removes Brave Browser that was installed for testing
 
