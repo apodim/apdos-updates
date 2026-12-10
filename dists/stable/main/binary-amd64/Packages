@@ -1,13 +1,13 @@
 Package: apdos-updates
-Version: 1.2
+Version: 1.4
 Architecture: all
 Maintainer: Apodim <apdos@qsoftvirtual.top>
-Filename: pool/main/apdos-updates_1.2_all.deb
-Size: 878
-MD5sum: ce517eebba6e26d5b7eb9534dd0070a9
-SHA1: ca48ffef939012a8ecebb11a13e8746c1ebfe867
-SHA256: 8879b6ec6274ad27896ff6c3e30e02a27703bd9f968866ed72732f064821738d
+Filename: pool/main/apdos-updates_1.4_all.deb
+Size: 1122
+MD5sum: 95680f3236ededaa0dec0d332710ad80
+SHA1: d344c69797754aed96a3ef8efd32471b8a497b1e
+SHA256: b052210b34a0e91a23f704214cad7d66f7b2fd2d831c40ac76a7232e041ca027
 Section: metapackages
 Priority: optional
-Description: apdOS 1.2 Update - Removes Brave Browser that was installed for testing
+Description: apdOS 1.4 Update - Fix GRUB entries to show apdOS 01 Cinnamon
 
