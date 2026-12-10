@@ -1,13 +1,13 @@
 Package: apdos-updates
-Version: 1.4
+Version: 1.5
 Architecture: all
 Maintainer: Apodim <apdos@qsoftvirtual.top>
-Filename: pool/main/apdos-updates_1.4_all.deb
-Size: 1122
-MD5sum: 95680f3236ededaa0dec0d332710ad80
-SHA1: d344c69797754aed96a3ef8efd32471b8a497b1e
-SHA256: b052210b34a0e91a23f704214cad7d66f7b2fd2d831c40ac76a7232e041ca027
+Filename: pool/main/apdos-updates_1.5_all.deb
+Size: 1208
+MD5sum: 0fb6a46bbf284ff791cd4ba24584da43
+SHA1: 3280eb20c62648177f9cc2d963679f12fe07d786
+SHA256: f56483439be1aae990562e4646631081c933c2f627fc51e3205e7b01b1850e4e
 Section: metapackages
 Priority: optional
-Description: apdOS 1.4 Update - Fix GRUB entries to show apdOS 01 Cinnamon
+Description: apdOS 1.5 Update - Force GRUB menu and UEFI labels to apdOS 01 Cinnamon
 
