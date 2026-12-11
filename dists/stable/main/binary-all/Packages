@@ -1,14 +1,14 @@
 Package: apdos-updates
-Version: 1.9
+Version: 1.6
 Architecture: all
 Maintainer: Apodim <apdos@qsoftvirtual.top>
 Depends: numlockx
-Filename: pool/main/apdos-updates_1.9_all.deb
-Size: 1770
-MD5sum: 61726f7619cfde1ffb16deb32ea600ac
-SHA1: c5a98f188f1c176ce62be16c0cd1aba308350d03
-SHA256: 4160ab15e1a14f3f4c1e511d8a2a0faa5741ffe015d331cbba1c132ce701807c
+Filename: pool/main/apdos-updates_1.6_all.deb
+Size: 978
+MD5sum: 3f0163bcb8eb61ef4c7d571ed05a6581
+SHA1: 4c54602da4a0f7fa84d42952268f55a10152d754
+SHA256: 724d36a1388b53df244a113bdbc0b19b11dc737928bc4b17511d0f1a5a888fdf
 Section: metapackages
 Priority: optional
-Description: apdOS 1.9 Update - Enforce apdOS 01 Cinnamon GRUB/OS branding and remove GDevelop Flatpak
+Description: apdOS 1.6 Update - Install numlockx and enable NumLock and user backgrounds on login screen
 
