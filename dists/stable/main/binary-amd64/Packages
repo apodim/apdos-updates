@@ -1,14 +1,14 @@
 Package: apdos-updates
-Version: 1.7
+Version: 1.8
 Architecture: all
 Maintainer: Apodim <apdos@qsoftvirtual.top>
-Depends: numlockx
-Filename: pool/main/apdos-updates_1.7_all.deb
-Size: 838
-MD5sum: 5081df1ba6d4d4325e10838eb2277745
-SHA1: 6d9c145934b6390b16aa38401160c8164e0cf0d2
-SHA256: 8c418719162b690bd30291bbb11798c3189de79ce1a5d718fafc92826a206592
+Depends: numlockx, kdeconnect
+Filename: pool/main/apdos-updates_1.8_all.deb
+Size: 882
+MD5sum: c23c23e5743600bb5b93034dc81fca2d
+SHA1: afa315e1416929fd3a51ccd7d0f5fb5cc7e6d771
+SHA256: de23f2f18cc36fc9f850771d5b2bc7888134680c416a386a8e1e4052f9958827
 Section: metapackages
 Priority: optional
-Description: apdOS 1.7 Update - Remove steam-devices package
+Description: apdOS 1.8 Update - Add KDE Connect
 
