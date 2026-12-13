@@ -1,3 +1,17 @@
+Package: apdos-layout-shortcut
+Version: 1.9
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Filename: pool/main/apdos-layout-shortcut_1.9_all.deb
+Size: 1060
+MD5sum: 2adcfa6e6b67481556336e643bdf6a76
+SHA1: 848cb9eef72937d46eb458de2754c554e8d928f5
+SHA256: 2ecf9bfba83b1893ca7fd74171269098164316d48e010d451362ba903b1540ec
+Section: utils
+Priority: optional
+Description: Set Left Shift + Alt shortcut for switching keyboard layout in Cinnamon
+ Configures org.cinnamon.desktop.keybindings.wm switch-input-source to Left Shift + Alt for apdOS.
+
 Package: apdos-updates
 Version: 1.8
 Architecture: all

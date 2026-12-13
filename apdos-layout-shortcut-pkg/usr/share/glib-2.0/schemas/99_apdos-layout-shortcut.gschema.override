@@ -1,0 +1,2 @@
+[org.cinnamon.desktop.keybindings.wm]
+switch-input-source=['<Shift><Alt>']

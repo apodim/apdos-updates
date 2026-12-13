@@ -1,0 +1,18 @@
+#!/bin/bash
+set -e
+
+glib-compile-schemas /usr/share/glib-2.0/schemas 2>/dev/null || true
+
+for uid_dir in /run/user/*; do
+    [ -d "$uid_dir/bus" ] || continue
+    uid="$(basename "$uid_dir")"
+    [ "$uid" -ge 1000 ] 2>/dev/null || continue
+    username="$(id -nu "$uid" 2>/dev/null || true)"
+    [ -n "$username" ] || continue
+
+    su -s /bin/bash "$username" -c \
+        "DBUS_SESSION_BUS_ADDRESS='unix:path=$uid_dir/bus' gsettings set org.cinnamon.desktop.keybindings.wm switch-input-source \"['<Shift><Alt>']\"" \
+        2>/dev/null || true
+done
+
+exit 0
