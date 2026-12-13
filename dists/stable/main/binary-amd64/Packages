@@ -16,13 +16,13 @@ Package: apdos-updates
 Version: 1.8
 Architecture: all
 Maintainer: Apodim <apdos@qsoftvirtual.top>
-Depends: numlockx, kdeconnect
+Depends: numlockx
 Filename: pool/main/apdos-updates_1.8_all.deb
-Size: 882
-MD5sum: c23c23e5743600bb5b93034dc81fca2d
-SHA1: afa315e1416929fd3a51ccd7d0f5fb5cc7e6d771
-SHA256: de23f2f18cc36fc9f850771d5b2bc7888134680c416a386a8e1e4052f9958827
+Size: 1236
+MD5sum: ce9dd51d195d0502ac32f93a7918d5a5
+SHA1: 4a98a14709e4c8908a51051d3876016ce4baaa53
+SHA256: 54cbe21700157f40c275912a898258cdf315d18b27210630b48217c04e2c7fa9
 Section: metapackages
 Priority: optional
-Description: apdOS 1.8 Update - Add KDE Connect
+Description: apdOS 1.8 Update - Set Left Shift + Left Alt as keyboard layout switch shortcut
 
