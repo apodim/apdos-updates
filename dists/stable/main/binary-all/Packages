@@ -30,16 +30,16 @@ Description: Set Left Shift + Alt shortcut for switching keyboard layout in Cinn
  Configures org.cinnamon.desktop.keybindings.wm switch-input-source to Left Shift + Alt for apdOS.
 
 Package: apdos-updates
-Version: 1.9
+Version: 1.10
 Architecture: all
 Maintainer: Apodim <apdos@qsoftvirtual.top>
 Depends: numlockx, xdotool, python3-gi, gir1.2-gtk-3.0
-Filename: pool/main/apdos-updates_1.9_all.deb
-Size: 1234
-MD5sum: 67bad0379f19f12e608e5d1a9377f467
-SHA1: 9ffc5fd62b28f20097744ada82ea1375478ae51e
-SHA256: fc85d9e0bf58aa437461a1ce3435bee0551217c37981b97013564b01b03f2478
+Filename: pool/main/apdos-updates_1.10_all.deb
+Size: 13628
+MD5sum: f087e8da8ac2567d36a83494d970f278
+SHA1: d0b14062932c7c836ebd7b6427631930b877fd8b
+SHA256: ba90fd147957c54bc0eb81187a306cfd8dded8cd3b506397da0f1cd43db941ae
 Section: metapackages
 Priority: optional
-Description: apdOS 1.9 Update - apdBoard clipboard history manager (Shift+Ctrl+V)
+Description: apdOS 1.10 Update - apdBoard (Super+V), clear pin badges, and session cleanup
 
