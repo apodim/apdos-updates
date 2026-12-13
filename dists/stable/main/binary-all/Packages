@@ -5,10 +5,10 @@ Maintainer: Apodim <apdos@qsoftvirtual.top>
 Depends: xdotool, python3-gi, gir1.2-gtk-3.0
 Recommends: dconf-cli
 Filename: pool/main/apdboard_1.1_all.deb
-Size: 1610
-MD5sum: c57d84d8bfcc046ae3fe0c8fe162e88e
-SHA1: 5d984bceb0df28cd034722d8ad3ccc1301d7a2dd
-SHA256: 1975fb64a354fdd68f5154a05a3b1c003dd52a1f14ba03cffb564aacca9648b6
+Size: 13636
+MD5sum: 0c4563ff6ae12614d54f607fc4a81984
+SHA1: 4e328ffdbaa9e014b6ee5ef24211a2ffef739802
+SHA256: 8297a4e1e4c461c41f1edbbada3f85612e330cf4ab3a31e0f0b516a7e3460632
 Section: utils
 Priority: optional
 Description: apdBoard clipboard history manager for Cinnamon (Super+V)
