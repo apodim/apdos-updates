@@ -1,0 +1,27 @@
+Architectures: amd64 all
+Codename: aqua-beta
+Components: main
+Date: Wed, 16 Dec 2026 14:59:20 +0000
+Label: apdOS aqua-beta
+Origin: Apodim
+Suite: aqua-beta
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-all/Packages
+ 135e24fa8e0daedf279845915cfe02bd               29 main/binary-all/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-amd64/Packages
+ 135e24fa8e0daedf279845915cfe02bd               29 main/binary-amd64/Packages.gz
+SHA1:
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-all/Packages
+ 3142136ed0b288f596ee60061735a09f4a073e59               29 main/binary-all/Packages.gz
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-amd64/Packages
+ 3142136ed0b288f596ee60061735a09f4a073e59               29 main/binary-amd64/Packages.gz
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-all/Packages
+ 6bcb3dc7b07ded21a5203270f036847d15d7ef20b3b4cba2a3463bf605edb8f2               29 main/binary-all/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-amd64/Packages
+ 6bcb3dc7b07ded21a5203270f036847d15d7ef20b3b4cba2a3463bf605edb8f2               29 main/binary-amd64/Packages.gz
+SHA512:
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-all/Packages
+ f72cee9cbad1c05b0a019334b40d3a20586583f167246555eee7408d203e363cd821fe201766ee8c3e74edcf9e8c580d7518a5be55f19d7b6f84331831a7c89f               29 main/binary-all/Packages.gz
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-amd64/Packages
+ f72cee9cbad1c05b0a019334b40d3a20586583f167246555eee7408d203e363cd821fe201766ee8c3e74edcf9e8c580d7518a5be55f19d7b6f84331831a7c89f               29 main/binary-amd64/Packages.gz
