@@ -1,31 +1,31 @@
 Architectures: amd64 all
 Codename: aqua-beta
 Components: main
-Date: Thu, 17 Dec 2026 13:33:10 +0000
+Date: Thu, 17 Dec 2026 13:34:04 +0000
 Label: apdOS aqua-beta
 Origin: Apodim
 Suite: aqua-beta
 MD5Sum:
- 46fffce0dc06654f63244cc3c5af1bd1              155 Release
+ 0725edff4c32f4c07f80c4a73e44df3c              155 Release
  d11948cd3de484767fcfd6ef1abf8358              590 main/binary-all/Packages
- 9494d8b9bd8d222b02160a9f1717d4f8              439 main/binary-all/Packages.gz
+ 8f304bf8b2d949fa33653c5812dbd935              439 main/binary-all/Packages.gz
  d11948cd3de484767fcfd6ef1abf8358              590 main/binary-amd64/Packages
- 9494d8b9bd8d222b02160a9f1717d4f8              439 main/binary-amd64/Packages.gz
+ 8f304bf8b2d949fa33653c5812dbd935              439 main/binary-amd64/Packages.gz
 SHA1:
- 3fd6debbaa26cd999cc466faed8550a1dd9fa91b              155 Release
+ b3e2b3353dda7d017b5acee5ce78549574541ed5              155 Release
  f6869c9e7095630d1df8ec4ca343ffadbc1a6934              590 main/binary-all/Packages
- 61ddbcbd66c422d641d54ac0dfa03b8b0fc55974              439 main/binary-all/Packages.gz
+ 8a494f62aff47d1f408fc146c5dfc2349408b4c4              439 main/binary-all/Packages.gz
  f6869c9e7095630d1df8ec4ca343ffadbc1a6934              590 main/binary-amd64/Packages
- 61ddbcbd66c422d641d54ac0dfa03b8b0fc55974              439 main/binary-amd64/Packages.gz
+ 8a494f62aff47d1f408fc146c5dfc2349408b4c4              439 main/binary-amd64/Packages.gz
 SHA256:
- 7cf857d741d2bfc9247a155bf4beda041b924cf48820a3f2bd14b1aea4d4185b              155 Release
+ 4ea7400e548a6261c4028dd1b965fc8c5542e7884254102f7877fb9d4d77a3d6              155 Release
  8465baa8d9ad23250128e5f9ac57a15cbbb5b908f1f701177527e3a8137e1b9c              590 main/binary-all/Packages
- cd0f34dfde87427ebdcfae4bf3ee5662845de752cf6e523897ad86dc6f08dc86              439 main/binary-all/Packages.gz
+ 7e436570ed9b5efed529cc331ff332104398186f39d6ca8d2c225e5c88722bf0              439 main/binary-all/Packages.gz
  8465baa8d9ad23250128e5f9ac57a15cbbb5b908f1f701177527e3a8137e1b9c              590 main/binary-amd64/Packages
- cd0f34dfde87427ebdcfae4bf3ee5662845de752cf6e523897ad86dc6f08dc86              439 main/binary-amd64/Packages.gz
+ 7e436570ed9b5efed529cc331ff332104398186f39d6ca8d2c225e5c88722bf0              439 main/binary-amd64/Packages.gz
 SHA512:
- 2bde7afb0808568aeaca4ba5fc6afca9c1bd9b3bd8999eaef585eadaf3e0267f99dbe7c6d9aef5c5cfce5ed8f652b05bce7a35ed1b81091385c6d3ac678d8dda              155 Release
+ 9bef822f78992d809203790c4add0f4ab4b33ebdfd86bbf1ca1e9e030d4e31027f1073c86ade12a60718407781849f190155cacf149a8884f0a80a5205980202              155 Release
  9225716a8558c70151f8d44f3192d14129cfd2bcced37055c79911c06901394e47f302c01613f79be78a9d3a0734b792f7c5b29050bb5b998d9565c1ee291831              590 main/binary-all/Packages
- ed479e3e52379d75596ca8db9c9bcd302ebc52826d03317b6e0d8133b494912c5479cbeae3581c875b16df89957f8a8aa93af477d296c956bfc0a913f2c42d53              439 main/binary-all/Packages.gz
+ 4f226e860ff70c5cc88eda64095702744c87abd0f181fb53c17d0796c401c48a9fdce661d14f6303a7961569b444875f8fac7d186096e815995963b841211121              439 main/binary-all/Packages.gz
  9225716a8558c70151f8d44f3192d14129cfd2bcced37055c79911c06901394e47f302c01613f79be78a9d3a0734b792f7c5b29050bb5b998d9565c1ee291831              590 main/binary-amd64/Packages
- ed479e3e52379d75596ca8db9c9bcd302ebc52826d03317b6e0d8133b494912c5479cbeae3581c875b16df89957f8a8aa93af477d296c956bfc0a913f2c42d53              439 main/binary-amd64/Packages.gz
+ 4f226e860ff70c5cc88eda64095702744c87abd0f181fb53c17d0796c401c48a9fdce661d14f6303a7961569b444875f8fac7d186096e815995963b841211121              439 main/binary-amd64/Packages.gz
