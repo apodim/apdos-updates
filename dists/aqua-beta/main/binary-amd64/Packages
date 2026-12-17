@@ -1,0 +1,16 @@
+Package: apdos-superdot-installer
+Version: 1.0.0
+Architecture: all
+Maintainer: Apodim <admin@qsoftvirtual.top>
+Depends: curl, python3, git
+Filename: pool/aqua-beta/apdos-superdot-installer_1.0.0_all.deb
+Size: 1374
+MD5sum: f5f55a1b5b73befaa61d4aade47007ba
+SHA1: 679d60b2c3a7d314d574a88e7e7814dadf1003c4
+SHA256: b226009d9b927bad850e97dd9d7d803d1eab6d5639658c3df33235e306d6f15e
+Section: utils
+Priority: optional
+Description: Installs SuperDot (Super+. emoji picker) on apdOS 27 Aqua
+ Fetches and installs the latest official SuperDot .deb release from
+ https://github.com/saikatnjm/superdot.
+
