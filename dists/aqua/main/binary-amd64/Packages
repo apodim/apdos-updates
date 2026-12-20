@@ -214,6 +214,21 @@ Priority: optional
 Description: apdOS 27 Aqua update metapackage
  Pulls apdBoard and SuperDot for apdOS 27.0.1 via the aqua APT channel.
 
+Package: apdos-updates
+Version: 27.0.2
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Depends: apdboard (>= 1.1), superdot, numlockx
+Filename: pool/main/apdos-updates_27.0.2_all.deb
+Size: 1316
+MD5sum: c564fc92929d3b3ea4e376b01dd91cb3
+SHA1: 8d3d880500e4fb1f965a44998b5dc15b826806f7
+SHA256: d3d3625f052709c3df887c33c5da6bacbed60766c35842f89e4812d3d84b3d25
+Section: metapackages
+Priority: optional
+Description: apdOS 27 Aqua update metapackage
+ Pulls apdBoard, SuperDot, and numlockx, and enables numlockx and draw-user-backgrounds.
+
 Package: superdot
 Version: 1.0.0
 Architecture: amd64
