@@ -1,0 +1,16 @@
+Package: apdos-updates
+Version: 1.0.0
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Depends: dconf-cli, libglib2.0-bin
+Filename: pool/aqua/apdos-updates_1.0.0_all.deb
+Size: 1224
+MD5sum: b393537a86da981cad0422bdb132393c
+SHA1: 203987f8fbcc73b4fce716dd731257fd2453e7e5
+SHA256: 65ba727247d4435b92a148071baffc9ea21ec954dc2c205f3863b9005d1d0ab5
+Section: misc
+Priority: optional
+Description: System updates and layout tweaks for apdOS 27 Aqua
+ Removes grouped-window-list@cinnamon.org from the center zone of panel1
+ in system dconf defaults and existing user sessions.
+
