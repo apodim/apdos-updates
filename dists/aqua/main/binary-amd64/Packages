@@ -1,16 +1,206 @@
-Package: apdos-updates
-Version: 1.0.0
+Package: apdboard
+Version: 1.1
 Architecture: all
 Maintainer: Apodim <apdos@qsoftvirtual.top>
-Depends: dconf-cli, libglib2.0-bin
-Filename: pool/aqua/apdos-updates_1.0.0_all.deb
-Size: 1224
-MD5sum: b393537a86da981cad0422bdb132393c
-SHA1: 203987f8fbcc73b4fce716dd731257fd2453e7e5
-SHA256: 65ba727247d4435b92a148071baffc9ea21ec954dc2c205f3863b9005d1d0ab5
-Section: misc
+Depends: xdotool, python3-gi, gir1.2-gtk-3.0
+Recommends: dconf-cli
+Filename: pool/main/apdboard_1.1_all.deb
+Size: 1610
+MD5sum: c57d84d8bfcc046ae3fe0c8fe162e88e
+SHA1: 5d984bceb0df28cd034722d8ad3ccc1301d7a2dd
+SHA256: 1975fb64a354fdd68f5154a05a3b1c003dd52a1f14ba03cffb564aacca9648b6
+Section: utils
 Priority: optional
-Description: System updates and layout tweaks for apdOS 27 Aqua
- Removes grouped-window-list@cinnamon.org from the center zone of panel1
- in system dconf defaults and existing user sessions.
+Description: apdBoard clipboard history manager for Cinnamon (Super+V)
+ Lightweight GTK 3 clipboard history popup with item pinning,
+ auto-paste via xdotool, and automatic unpinned cleanup across sessions.
+
+Package: apdos-layout-shortcut
+Version: 1.9
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Filename: pool/main/apdos-layout-shortcut_1.9_all.deb
+Size: 1060
+MD5sum: 2adcfa6e6b67481556336e643bdf6a76
+SHA1: 848cb9eef72937d46eb458de2754c554e8d928f5
+SHA256: 2ecf9bfba83b1893ca7fd74171269098164316d48e010d451362ba903b1540ec
+Section: utils
+Priority: optional
+Description: Set Left Shift + Alt shortcut for switching keyboard layout in Cinnamon
+ Configures org.cinnamon.desktop.keybindings.wm switch-input-source to Left Shift + Alt for apdOS.
+
+Package: apdos-updates
+Version: 1.0
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Filename: pool/main/apdos-updates_1.0_all.deb
+Size: 510
+MD5sum: 71f91713c72545a8d9837dab5d64c811
+SHA1: 689a714f51eca2eb33394f5dc1beba4867b95db2
+SHA256: a1324becd077af6c1a18e2498e3c5ede6c954f84db8502e6239439dfe6f96159
+Section: metapackages
+Priority: optional
+Description: Base metapackage for official apdOS updates
+
+Package: apdos-updates
+Version: 1.1
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Depends: curl
+Filename: pool/main/apdos-updates_1.1_all.deb
+Size: 980
+MD5sum: 98b83197f40dd100758b780825f48f87
+SHA1: 64f2a2845b018b75b4ed67ffb53bd5dcb3af322d
+SHA256: 96ef7cfbaabb6aee201dea284a0f62f3561561bb9b530eafc78f4a14a4e589d0
+Section: metapackages
+Priority: optional
+Description: apdOS 1.1 Update - Adds official Brave Browser support
+
+Package: apdos-updates
+Version: 1.10
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Depends: numlockx, xdotool, python3-gi, gir1.2-gtk-3.0
+Filename: pool/main/apdos-updates_1.10_all.deb
+Size: 13628
+MD5sum: f087e8da8ac2567d36a83494d970f278
+SHA1: d0b14062932c7c836ebd7b6427631930b877fd8b
+SHA256: ba90fd147957c54bc0eb81187a306cfd8dded8cd3b506397da0f1cd43db941ae
+Section: metapackages
+Priority: optional
+Description: apdOS 1.10 Update - apdBoard (Super+V), clear pin badges, and session cleanup
+
+Package: apdos-updates
+Version: 1.2
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Filename: pool/main/apdos-updates_1.2_all.deb
+Size: 878
+MD5sum: ce517eebba6e26d5b7eb9534dd0070a9
+SHA1: ca48ffef939012a8ecebb11a13e8746c1ebfe867
+SHA256: 8879b6ec6274ad27896ff6c3e30e02a27703bd9f968866ed72732f064821738d
+Section: metapackages
+Priority: optional
+Description: apdOS 1.2 Update - Removes Brave Browser that was installed for testing
+
+Package: apdos-updates
+Version: 1.4
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Filename: pool/main/apdos-updates_1.4_all.deb
+Size: 1122
+MD5sum: 95680f3236ededaa0dec0d332710ad80
+SHA1: d344c69797754aed96a3ef8efd32471b8a497b1e
+SHA256: b052210b34a0e91a23f704214cad7d66f7b2fd2d831c40ac76a7232e041ca027
+Section: metapackages
+Priority: optional
+Description: apdOS 1.4 Update - Fix GRUB entries to show apdOS 01 Cinnamon
+
+Package: apdos-updates
+Version: 1.5
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Filename: pool/main/apdos-updates_1.5_all.deb
+Size: 1208
+MD5sum: 0fb6a46bbf284ff791cd4ba24584da43
+SHA1: 3280eb20c62648177f9cc2d963679f12fe07d786
+SHA256: f56483439be1aae990562e4646631081c933c2f627fc51e3205e7b01b1850e4e
+Section: metapackages
+Priority: optional
+Description: apdOS 1.5 Update - Force GRUB menu and UEFI labels to apdOS 01 Cinnamon
+
+Package: apdos-updates
+Version: 1.6
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Depends: numlockx
+Filename: pool/main/apdos-updates_1.6_all.deb
+Size: 978
+MD5sum: 3f0163bcb8eb61ef4c7d571ed05a6581
+SHA1: 4c54602da4a0f7fa84d42952268f55a10152d754
+SHA256: 724d36a1388b53df244a113bdbc0b19b11dc737928bc4b17511d0f1a5a888fdf
+Section: metapackages
+Priority: optional
+Description: apdOS 1.6 Update - Install numlockx and enable NumLock and user backgrounds on login screen
+
+Package: apdos-updates
+Version: 1.7
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Depends: numlockx
+Filename: pool/main/apdos-updates_1.7_all.deb
+Size: 838
+MD5sum: 5081df1ba6d4d4325e10838eb2277745
+SHA1: 6d9c145934b6390b16aa38401160c8164e0cf0d2
+SHA256: 8c418719162b690bd30291bbb11798c3189de79ce1a5d718fafc92826a206592
+Section: metapackages
+Priority: optional
+Description: apdOS 1.7 Update - Remove steam-devices package
+
+Package: apdos-updates
+Version: 1.8
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Depends: numlockx
+Filename: pool/main/apdos-updates_1.8_all.deb
+Size: 1236
+MD5sum: ce9dd51d195d0502ac32f93a7918d5a5
+SHA1: 4a98a14709e4c8908a51051d3876016ce4baaa53
+SHA256: 54cbe21700157f40c275912a898258cdf315d18b27210630b48217c04e2c7fa9
+Section: metapackages
+Priority: optional
+Description: apdOS 1.8 Update - Set Left Shift + Left Alt as keyboard layout switch shortcut
+
+Package: apdos-updates
+Version: 1.9
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Depends: numlockx, xdotool, python3-gi, gir1.2-gtk-3.0
+Filename: pool/main/apdos-updates_1.9_all.deb
+Size: 1234
+MD5sum: 67bad0379f19f12e608e5d1a9377f467
+SHA1: 9ffc5fd62b28f20097744ada82ea1375478ae51e
+SHA256: fc85d9e0bf58aa437461a1ce3435bee0551217c37981b97013564b01b03f2478
+Section: metapackages
+Priority: optional
+Description: apdOS 1.9 Update - apdBoard clipboard history manager (Shift+Ctrl+V)
+
+Package: apdos-updates
+Version: 27.0.1
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Depends: apdboard (>= 1.1), superdot
+Filename: pool/main/apdos-updates_27.0.1_all.deb
+Size: 590
+MD5sum: 0a1e3a11aa9e80b806043a072854c670
+SHA1: a9c2b6ae75d6e241bfa4b59710120193684af10b
+SHA256: 9d4aebbf65d25118a7e22c3d53339b488b1f80de96905dbda28c62d071309807
+Section: metapackages
+Priority: optional
+Description: apdOS 27 Aqua update metapackage
+ Pulls apdBoard and SuperDot for apdOS 27.0.1 via the aqua APT channel.
+
+Package: superdot
+Version: 1.0.0
+Architecture: amd64
+Maintainer: SuperDot <saikatnjm@users.noreply.github.com>
+Installed-Size: 368
+Depends: libc6 (>= 2.34), libgtk-3-0 (>= 3.22), python3, python3-gi, gir1.2-glib-2.0
+Recommends: fonts-noto-color-emoji, libxtst6
+Filename: pool/main/superdot_amd64.deb
+Size: 80920
+MD5sum: d808262cf5b53c4ba0b515c3f2d89432
+SHA1: 85104d2b3adc7470ad85584ac53106517a1d8c26
+SHA256: 952dd02afcaf037675d15b2951ed75f89f4bcb8ef5c9afd48fe85a6531a97bde
+Section: utils
+Priority: optional
+Homepage: https://github.com/saikatnjm/superdot
+Description: Emoji for Linux: the Win+. emoji panel
+ SuperDot brings the Windows emoji panel (Win+.) to Linux. Press Super+. in
+ any app, type to search, and pick an emoji, kaomoji or symbol: it is typed
+ where you were writing, and your clipboard is put back afterwards. Skin
+ tones, recently used, and only the emoji your fonts can draw. Works on GNOME,
+ KDE Plasma, Cinnamon, MATE and Xfce, on Wayland and X11.
+ .
+ A single small C program; no network access.
 
