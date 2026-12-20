@@ -15,6 +15,23 @@ Description: apdBoard clipboard history manager for Cinnamon (Super+V)
  Lightweight GTK 3 clipboard history popup with item pinning,
  auto-paste via xdotool, and automatic unpinned cleanup across sessions.
 
+Package: apdboard
+Version: 1.2
+Architecture: all
+Maintainer: Apodim <apdos@qsoftvirtual.top>
+Depends: xdotool, python3-gi, gir1.2-gtk-3.0
+Recommends: dconf-cli
+Filename: pool/main/apdboard_1.2_all.deb
+Size: 1784
+MD5sum: e2171def64cb973afdf9db5878829b94
+SHA1: 39641022ac74168b2ed7898552ad3a286bd8573c
+SHA256: 1ed906286c93ebb2323c3ebabce87c5299c7353ea4d7852e7e6d130d0893e7a6
+Section: utils
+Priority: optional
+Description: apdBoard clipboard history manager for Cinnamon (Super+V)
+ Lightweight GTK 3 clipboard history popup with item pinning,
+ auto-paste via xdotool, and automatic unpinned cleanup across sessions.
+
 Package: apdos-layout-shortcut
 Version: 1.9
 Architecture: all
