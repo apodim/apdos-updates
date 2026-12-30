@@ -1,45 +1,14 @@
-Package: apdboard
-Version: 1.1
-Architecture: all
-Maintainer: Apodim <apdos@qsoftvirtual.top>
-Depends: xdotool, python3-gi, gir1.2-gtk-3.0
-Recommends: dconf-cli
-Filename: pool/main/apdboard_1.1_all.deb
-Size: 1610
-MD5sum: c57d84d8bfcc046ae3fe0c8fe162e88e
-SHA1: 5d984bceb0df28cd034722d8ad3ccc1301d7a2dd
-SHA256: 1975fb64a354fdd68f5154a05a3b1c003dd52a1f14ba03cffb564aacca9648b6
-Section: utils
-Priority: optional
-Description: apdBoard clipboard history manager for Cinnamon (Super+V)
- Lightweight GTK 3 clipboard history popup with item pinning,
- auto-paste via xdotool, and automatic unpinned cleanup across sessions.
-
-Package: apdos-layout-shortcut
-Version: 1.9
-Architecture: all
-Maintainer: Apodim <apdos@qsoftvirtual.top>
-Filename: pool/main/apdos-layout-shortcut_1.9_all.deb
-Size: 1060
-MD5sum: 2adcfa6e6b67481556336e643bdf6a76
-SHA1: 848cb9eef72937d46eb458de2754c554e8d928f5
-SHA256: 2ecf9bfba83b1893ca7fd74171269098164316d48e010d451362ba903b1540ec
-Section: utils
-Priority: optional
-Description: Set Left Shift + Alt shortcut for switching keyboard layout in Cinnamon
- Configures org.cinnamon.desktop.keybindings.wm switch-input-source to Left Shift + Alt for apdOS.
-
 Package: apdos-updates
-Version: 1.10
+Version: 1.11
 Architecture: all
 Maintainer: Apodim <apdos@qsoftvirtual.top>
-Depends: numlockx, xdotool, python3-gi, gir1.2-gtk-3.0
-Filename: pool/main/apdos-updates_1.10_all.deb
-Size: 13628
-MD5sum: f087e8da8ac2567d36a83494d970f278
-SHA1: d0b14062932c7c836ebd7b6427631930b877fd8b
-SHA256: ba90fd147957c54bc0eb81187a306cfd8dded8cd3b506397da0f1cd43db941ae
+Depends: numlockx, xdotool, python3-gi, gir1.2-gtk-3.0, mintsources
+Filename: pool/main/apdos-updates_1.11_all.deb
+Size: 924
+MD5sum: f80de948bb2b274f50d75423dce6d94b
+SHA1: b21f41e8e9989b114af0433fca8369fd5f5c489a
+SHA256: c55a229933d664d6a8b883cf46a19c8e761cd2e04893b105938a743195ad1568
 Section: metapackages
 Priority: optional
-Description: apdOS 1.10 Update - apdBoard (Super+V), clear pin badges, and session cleanup
+Description: apdOS 1.11 Update - Fix Software Sources (mintsources) launch issue (zena)
 
